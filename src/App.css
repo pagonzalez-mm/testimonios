@@ -1,0 +1,35 @@
+*{
+    margin:0;
+    padding: 0;
+}                     /* para todo en general*/
+
+html,body{
+    font-size:18px;
+    background-color:rgb(238, 228, 228) ;
+}                       /* para el html en general y el body*/
+
+h1{
+    max-width: 940px;
+    font-size: 2.5em;       /* para que se adapte*/
+    font-family: sans-serif;
+    font-weight: 700;       /* letra gruesa*/
+    line-height: 1.1;       /* que tanto se separara las lineas*/
+    margin: 40px auto;
+    text-align: center;
+}
+.App{
+    min-height: 100vh;     /* esto para que se adapte al navegador*/
+    display: flex;         /* para que los elementos tengan una flexibilidad que se le pondra a continuacion*/
+    flex-wrap: wrap;       /* para que cuando los elementos esten muy encimados por disminuir la pantalla se coloquen luego uno debajo del otro*/
+    align-items: center;   /* centra los elementos*/
+    justify-content: center;    /* justifica los elementos*/
+    text-align: center;     /* centra el texto*/
+}
+
+.contenedor-principal{
+    min-height: 600px;
+    display: flex;
+    flex-wrap: wrap;            /* muy importante para que se pongan los elementos uno debajo del otro*/
+    align-items: center;
+    justify-content: center;
+}
